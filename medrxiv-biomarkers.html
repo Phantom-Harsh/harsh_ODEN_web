@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biomarker Stratification | AI4PD Research Portfolio</title>
+    <meta
+      name="description"
+      content="AI4PD research page for the medRxiv biomarker precision-stratification paper."
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="title-row">
+          <div>
+            <p class="site-title">AI4PD Research Portfolio</p>
+            <p class="site-kicker">Genetic, molecular, prodromal, and wearable biomarker stratification</p>
+          </div>
+          <a class="back-link" href="index.html">Home</a>
+        </div>
+        <nav class="site-nav" aria-label="Research pages">
+          <a href="index.html">Home</a>
+          <a href="miccai-motor-states.html">MICCAI</a>
+          <a href="medrxiv-biomarkers.html">medRxiv</a>
+          <a href="npj-trial-enrichment.html">NPJ</a>
+          <a href="qc-phast.html">QC-PHAST</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="paper-hero" aria-labelledby="page-title">
+        <p class="crumbs"><a href="index.html">AI4PD Research</a> / medRxiv biomarker paper</p>
+        <div class="paper-hero-grid">
+          <div>
+            <div class="badge-row"><span class="badge preprint">medRxiv preprint</span></div>
+            <h1 id="page-title">Connecting Parkinson's biology, genetics, and wearable signals.</h1>
+            <p class="lead-copy">
+              This work asks how biological markers can make Parkinson's stratification more meaningful than symptom scores alone.
+              It combines LRRK2 genetics, molecular assays, alpha-synuclein seed amplification, early risk markers, and wearable
+              gait signals in a Bayesian machine-learning framework.
+            </p>
+            <p class="author-note">
+              <strong>Authors:</strong> Harsh Milind Tirhekar, Priyanshi Yadav, and Chandrajit Bajaj.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="Files_Uploaded/MEdrxiv.pdf">Read manuscript PDF</a>
+              <a class="button secondary" href="https://www.medrxiv.org/content/10.64898/2025.12.02.25340302v1">medRxiv paper page</a>
+              <a class="button secondary" href="https://doi.org/10.64898/2025.12.02.25340302">View DOI</a>
+            </div>
+          </div>
+          <figure class="hero-panel">
+            <img src="assets/figures/medrxiv-integrated-framework.png" alt="Integrated multi-modal precision medicine framework." />
+            <figcaption>Lead figure: integrated biomarker framework spanning genetics, molecular assays, wearables, and outputs.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="paper-story-title">
+        <h2 class="section-title" id="paper-story-title">The Story In One Minute</h2>
+        <p class="section-intro">
+          Motor scores describe what we see. Biomarkers help explain why it may be happening. This paper builds the biological
+          layer of AI4PD by joining genetic risk, molecular markers, early disease features, and wearable movement signals into
+          one stratification framework.
+        </p>
+        <div class="storyline-grid">
+          <article class="storyline-card">
+            <h3>The problem</h3>
+            <p>Two patients can look similar clinically but have different biological drivers, risk profiles, or progression mechanisms.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The idea</h3>
+            <p>Bring LRRK2 genetics, molecular assays, alpha-synuclein pathology, prodromal markers, and wearable gait into the same evidence layer.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The validation</h3>
+            <p>Use multi-cohort data, risk modeling, wearable signal analysis, and Bayesian clustering with stability checks.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The result</h3>
+            <p>AI4PD gains a mechanism-aware view of Parkinson's disease, not only a symptom-score view.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="reader-title">
+        <h2 class="section-title" id="reader-title">Read This Through Three Lenses</h2>
+        <div class="reader-grid">
+          <article class="reader-card">
+            <h3>Medical lens</h3>
+            <p><strong>Clinical meaning:</strong> biomarker-informed stratification can help define risk groups and trial populations more carefully.</p>
+          </article>
+          <article class="reader-card">
+            <h3>Biomedical lens</h3>
+            <p><strong>Biological link:</strong> LRRK2 biology, synuclein seed amplification, prodromal markers, and wearable behavior become connected evidence streams.</p>
+          </article>
+          <article class="reader-card">
+            <h3>AI/ML lens</h3>
+            <p><strong>Modeling contribution:</strong> heterogeneous clinical and biological variables are fused through Bayesian learning and stability-aware clustering.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="claim-title">
+        <h2 class="section-title" id="claim-title">What The Paper Shows, Suggests, And Does Not Claim</h2>
+        <div class="claim-grid">
+          <article class="claim-card shows">
+            <h3>Shows</h3>
+            <p>Genetic, molecular, prodromal, clinical, and wearable signals can be organized into one mechanism-aware Parkinson's stratification framework.</p>
+          </article>
+          <article class="claim-card suggests">
+            <h3>Suggests</h3>
+            <p>LRRK2 biology, alpha-synuclein pathology, and wearable motor behavior may help define better risk groups and trial hypotheses.</p>
+          </article>
+          <article class="claim-card boundary">
+            <h3>Does not claim</h3>
+            <p>The model is not a deployed diagnostic tool, not a treatment selector, and not a substitute for clinical or molecular confirmation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="method-flow-title">
+        <h2 class="section-title" id="method-flow-title">Method Flow</h2>
+        <div class="pipeline-flow">
+          <article class="pipeline-step">
+            <span class="step-index">1</span>
+            <h3>Cohort data</h3>
+            <p>Combine PPMI and LRRK2 Consortium evidence streams.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">2</span>
+            <h3>Biology layer</h3>
+            <p>Measure genetic risk, molecular markers, alpha-synuclein signals, and prodromal features.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">3</span>
+            <h3>Digital motor layer</h3>
+            <p>Use wearable IMU signals such as arm swing asymmetry and dual-task cost.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">4</span>
+            <h3>Bayesian learning</h3>
+            <p>Integrate heterogeneous signals and check clustering stability.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">5</span>
+            <h3>Precision hypotheses</h3>
+            <p>Generate mechanism-aware groups for prospective validation and trial design.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="metrics-title">
+        <h2 class="section-title" id="metrics-title">Key Results</h2>
+        <div class="metric-grid">
+          <article class="metric">
+            <strong>1.92x</strong>
+            <span>LRRK2 G2019S PD risk</span>
+            <p>Reported Parkinson's prevalence ratio for LRRK2 mutation carriers.</p>
+          </article>
+          <article class="metric">
+            <strong>+4.35</strong>
+            <span>motor points</span>
+            <p>Higher baseline motor severity reported in LRRK2 carriers with Parkinson's disease.</p>
+          </article>
+          <article class="metric">
+            <strong>27%</strong>
+            <span>arm swing asymmetry</span>
+            <p>Wearable sensor signal that can support scalable motor monitoring.</p>
+          </article>
+          <article class="metric">
+            <strong>0.717</strong>
+            <span>risk-model AUC</span>
+            <p>Risk prediction performance reported with calibration slope 1.197.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="validation-snapshot-title">
+        <h2 class="section-title" id="validation-snapshot-title">Validation Snapshot</h2>
+        <div class="table-wrap">
+          <table class="validation-table">
+            <thead>
+              <tr>
+                <th>Evidence stream</th>
+                <th>What it tests</th>
+                <th>Reported signal</th>
+                <th>Why it matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>LRRK2 genetics</td>
+                <td>Whether genetic risk is clinically visible.</td>
+                <td>1.92x Parkinson's prevalence ratio; +4.35 motor points.</td>
+                <td>Connects mechanism-targeted biology with measurable motor burden.</td>
+              </tr>
+              <tr>
+                <td>Wearable IMU</td>
+                <td>Whether movement behavior can be measured scalably.</td>
+                <td>27% arm swing asymmetry; 14.87% dual-task cost.</td>
+                <td>Adds remote, repeatable motor monitoring beyond clinic visits.</td>
+              </tr>
+              <tr>
+                <td>Molecular markers</td>
+                <td>Whether pathway markers can support target engagement and disease framing.</td>
+                <td>phospho-LRRK2 and CSF alpha-synuclein seed-amplification signals.</td>
+                <td>Links stratification to biology, not only symptoms.</td>
+              </tr>
+              <tr>
+                <td>Risk modeling</td>
+                <td>Whether combined features can support risk stratification.</td>
+                <td>AUC 0.717; calibration slope 1.197.</td>
+                <td>Provides a preprint-level basis for future validation, not clinical deployment.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="story-title">
+        <h2 class="section-title" id="story-title">How The Paper Builds The Claim</h2>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Symptoms are not enough</h3>
+            <p>
+              The paper starts from a simple clinical truth: visible motor symptoms do not reveal the full mechanism. Two patients
+              may look similar in clinic but differ in genetics, molecular pathology, or prodromal risk.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Biomarkers create the mechanism layer</h3>
+            <p>
+              LRRK2 status, phospho-LRRK2, alpha-synuclein seed amplification, olfaction, RBD, and wearable gait become different
+              views of the same stratification problem.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Wearables make the signal scalable</h3>
+            <p>
+              Wearable IMU signals such as arm swing asymmetry and dual-task cost add a practical bridge between molecular biology
+              and day-to-day movement behavior.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Validation boundary</h3>
+            <p>
+              This is a preprint evidence layer for prospective validation and trial stratification. It should not be interpreted as
+              a deployed diagnostic device or treatment-selection product.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="figures-title">
+        <h2 class="section-title" id="figures-title">Primary Figures</h2>
+        <p class="section-intro">
+          Read the figures from biology to monitoring: LRRK2 risk anchors the genetic story, wearable panels show scalable digital
+          measurement, and the pathway figure explains how molecular mechanisms connect back to stratification.
+        </p>
+        <div class="figure-grid">
+          <article class="figure-card">
+            <img src="assets/figures/medrxiv-lrrk2-risk-severity.png" alt="LRRK2 genetic risk and motor severity figure." />
+            <h3>LRRK2 risk and severity</h3>
+            <p>Shows how LRRK2 genetic status relates to Parkinson's risk and motor severity.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/medrxiv-wearable-biomarkers.png" alt="Wearable arm swing asymmetry and dual-task cost panels." />
+            <h3>Wearable digital biomarkers</h3>
+            <p>Shows how movement sensors can capture motor behavior outside a single clinic score.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/medrxiv-pathway-mechanisms.png" alt="Biological pathway mechanisms and hierarchy." />
+            <h3>Biological mechanism hierarchy</h3>
+            <p>Gives biomedical readers a deeper view of the pathways used for mechanism-aware stratification.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="callout" aria-labelledby="ai4pd-role-title">
+        <h2 class="section-title" id="ai4pd-role-title">What This Adds To AI4PD</h2>
+        <p>
+          This work gives AI4PD its biological stratification layer. It connects LRRK2 genetic risk, molecular target-engagement
+          markers, alpha-synuclein pathology, early disease signatures, and wearable gait behavior with the motor phenotype story.
+        </p>
+        <p class="disclaimer">
+          Validation note: this posted preprint supports hypothesis generation and prospective validation, not a deployed
+          diagnostic or treatment-selection product.
+        </p>
+      </section>
+
+      <nav class="page-nav" aria-label="Related research">
+        <a href="miccai-motor-states.html">Motor-state trajectories <span>Accepted MICCAI and latest bioRxiv update.</span></a>
+        <a href="npj-trial-enrichment.html">Next: Trial enrichment <span>Rapid progressors across four cohorts.</span></a>
+        <a href="qc-phast.html">QC-PHAST digital twin <span>Physics-aware digital-twin direction.</span></a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <h3>AI4PD Research</h3>
+          <p>Summary of the medRxiv biomarker precision-stratification work.</p>
+        </div>
+        <div>
+          <h3>Manuscript</h3>
+          <div class="footer-links">
+            <a href="Files_Uploaded/MEdrxiv.pdf">medRxiv PDF</a>
+            <a href="https://www.medrxiv.org/content/10.64898/2025.12.02.25340302v1">medRxiv paper page</a>
+            <a href="https://doi.org/10.64898/2025.12.02.25340302">medRxiv DOI</a>
+          </div>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="https://cvc-lab.github.io/parkinsons-website/">AI4PD Home</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

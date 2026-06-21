@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trial Enrichment | AI4PD Research Portfolio</title>
+    <meta
+      name="description"
+      content="AI4PD page for the NPJ manuscript in preparation on motor phenotyping and trial enrichment."
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="title-row">
+          <div>
+            <p class="site-title">AI4PD Research Portfolio</p>
+            <p class="site-kicker">Trial enrichment and rapid-progressor phenotyping across cohorts</p>
+          </div>
+          <a class="back-link" href="index.html">Home</a>
+        </div>
+        <nav class="site-nav" aria-label="Research pages">
+          <a href="index.html">Home</a>
+          <a href="miccai-motor-states.html">MICCAI</a>
+          <a href="medrxiv-biomarkers.html">medRxiv</a>
+          <a href="npj-trial-enrichment.html">NPJ</a>
+          <a href="qc-phast.html">QC-PHAST</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="paper-hero" aria-labelledby="page-title">
+        <p class="crumbs"><a href="index.html">AI4PD Research</a> / NPJ manuscript in preparation</p>
+        <div class="paper-hero-grid">
+          <div>
+            <div class="badge-row"><span class="badge internal">Manuscript complete</span></div>
+            <h1 id="page-title">Finding motor phenotypes that can make Parkinson's trials more informative.</h1>
+            <p class="lead-copy">
+              This manuscript focuses on a practical trial-design problem: Parkinson's patients progress at different speeds and with
+              different motor patterns. By mapping motor phenotypes across four cohorts, the work identifies rapid progressors and
+              candidate enrichment groups for future prospective trials.
+            </p>
+            <p class="author-note">
+              <strong>Authors:</strong> Harsh Milind Tirhekar, Priyanshi Yadav, and Chandrajit Bajaj.
+            </p>
+            <div class="hero-actions">
+              <span class="button secondary disabled" aria-disabled="true">Manuscript available by request</span>
+              <a class="button secondary" href="#figures-title">View figures</a>
+            </div>
+            <p class="contact-note">
+              For manuscript access, contact
+              <a href="mailto:cbajaj@cs.utexas.edu">cbajaj@cs.utexas.edu</a> or
+              <a href="mailto:harsh.tirhekar@utexas.edu">harsh.tirhekar@utexas.edu</a>.
+            </p>
+          </div>
+          <figure class="hero-panel">
+            <img src="assets/figures/npj-rapid-progressor-trajectories.png" alt="Longitudinal motor progression trajectories." />
+            <figcaption>Lead figure: stable, improving, and rapid-progressor trajectories across follow-up.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="paper-story-title">
+        <h2 class="section-title" id="paper-story-title">The Story In One Minute</h2>
+        <p class="section-intro">
+          A trial can miss a treatment effect when slow progressors, stable patients, and fast progressors are mixed together.
+          This manuscript uses large-scale motor phenotyping to find the patients whose trajectories are most informative for
+          future disease-modification studies.
+        </p>
+        <div class="storyline-grid">
+          <article class="storyline-card">
+            <h3>The problem</h3>
+            <p>Parkinson's trials are weakened by heterogeneity: patients start from different motor patterns and progress at different speeds.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The idea</h3>
+            <p>Map motor phenotypes across four cohorts and identify groups, especially rapid progressors, that may make trials more sensitive.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The validation</h3>
+            <p>Use cohort harmonization, density-based clustering, bootstrap stability, longitudinal trajectories, and soft patient assignments.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The result</h3>
+            <p>AI4PD gains a trial-enrichment layer for asking who should be enrolled, monitored, or stratified in future studies.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="reader-title">
+        <h2 class="section-title" id="reader-title">Read This Through Three Lenses</h2>
+        <div class="reader-grid">
+          <article class="reader-card">
+            <h3>Medical lens</h3>
+            <p><strong>Clinical meaning:</strong> rapid progressors are the patients most likely to show measurable change over a realistic trial window.</p>
+          </article>
+          <article class="reader-card">
+            <h3>Biomedical lens</h3>
+            <p><strong>Biological link:</strong> phenotype groups can be connected with genetics, biomarkers, gait measures, and treatment-response hypotheses.</p>
+          </article>
+          <article class="reader-card">
+            <h3>AI/ML lens</h3>
+            <p><strong>Modeling contribution:</strong> the work scales motor phenotyping across cohorts, uses robust clustering, and keeps transitional patients visible through soft assignment.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="claim-title">
+        <h2 class="section-title" id="claim-title">What The Manuscript Shows, Suggests, And Does Not Claim</h2>
+        <div class="claim-grid">
+          <article class="claim-card shows">
+            <h3>Shows</h3>
+            <p>Large-scale motor phenotyping can organize Parkinson's heterogeneity across cohorts and identify rapid-progressor trajectories.</p>
+          </article>
+          <article class="claim-card suggests">
+            <h3>Suggests</h3>
+            <p>Rapid progressors and phenotype-aware subgroups may help future trials enroll cohorts with clearer progression signal.</p>
+          </article>
+          <article class="claim-card boundary">
+            <h3>Does not claim</h3>
+            <p>The manuscript does not qualify a clinical endpoint, prescribe treatment, or prove phenotype-specific therapy response without prospective testing.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="method-flow-title">
+        <h2 class="section-title" id="method-flow-title">Trial-Enrichment Flow</h2>
+        <div class="pipeline-flow">
+          <article class="pipeline-step">
+            <span class="step-index">1</span>
+            <h3>Four cohorts</h3>
+            <p>Harmonize PPMI, FoxInsight, PDBP, and BioFIND motor evidence.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">2</span>
+            <h3>Phenotype map</h3>
+            <p>Build a high-resolution motor phenotype map using density-based clustering.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">3</span>
+            <h3>Trajectory groups</h3>
+            <p>Separate stable, improving, and rapid-progressor patterns over follow-up.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">4</span>
+            <h3>Candidate enrichment</h3>
+            <p>Identify groups likely to show measurable change in future trials.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">5</span>
+            <h3>Prospective test</h3>
+            <p>Move from retrospective signal to trial validation before clinical use.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="metrics-title">
+        <h2 class="section-title" id="metrics-title">Key Results</h2>
+        <div class="metric-grid">
+          <article class="metric">
+            <strong>62,543</strong>
+            <span>unique patients</span>
+            <p>Four-cohort scale across PPMI, FoxInsight, PDBP, and BioFIND.</p>
+          </article>
+          <article class="metric">
+            <strong>70</strong>
+            <span>motor phenotypes</span>
+            <p>High-resolution motor phenotype map derived from density-based clustering.</p>
+          </article>
+          <article class="metric">
+            <strong>16.6%</strong>
+            <span>rapid progressors</span>
+            <p>Candidate subgroup with faster decline, reported as +2.02 UPDRS points per visit.</p>
+          </article>
+          <article class="metric">
+            <strong>0.94</strong>
+            <span>bootstrap stability</span>
+            <p>Reported robustness of the phenotype structure under resampling.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="validation-snapshot-title">
+        <h2 class="section-title" id="validation-snapshot-title">Validation Snapshot</h2>
+        <div class="table-wrap">
+          <table class="validation-table">
+            <thead>
+              <tr>
+                <th>Question</th>
+                <th>How it was tested</th>
+                <th>Reported result</th>
+                <th>Why it matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Can motor heterogeneity be mapped at scale?</td>
+                <td>Four-cohort motor phenotyping.</td>
+                <td>62,543 unique patients; 70 motor phenotypes.</td>
+                <td>Moves phenotyping beyond small single-cohort studies.</td>
+              </tr>
+              <tr>
+                <td>Are phenotype structures robust?</td>
+                <td>Bootstrap validation of clustering structure.</td>
+                <td>Bootstrap stability 0.94.</td>
+                <td>Suggests the phenotype map is not just an artifact of one sample split.</td>
+              </tr>
+              <tr>
+                <td>Can rapid progressors be identified?</td>
+                <td>Longitudinal trajectory analysis.</td>
+                <td>16.6% rapid-progressor subgroup; +2.02 UPDRS points per visit.</td>
+                <td>Provides a candidate enrichment signal for future disease-modification trials.</td>
+              </tr>
+              <tr>
+                <td>Can phenotype maps connect to mechanisms?</td>
+                <td>Genetic, biomarker, and wearable linkage analyses.</td>
+                <td>LRRK2 burden and gait-motor signals reported.</td>
+                <td>Links trial enrichment to biological and digital endpoints.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="story-title">
+        <h2 class="section-title" id="story-title">How The Paper Builds The Claim</h2>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Trial failure is partly a cohort problem</h3>
+            <p>
+              A trial can look negative when the enrolled cohort is too mixed. Stable, improving, and rapidly worsening patients can
+              dilute each other's signal.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Rapid progressors are an enrichment target</h3>
+            <p>
+              The rapid-progressor subgroup gives future trials a concrete hypothesis: enroll patients who are more likely to change
+              measurably during the trial window.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Large cohorts make rare patterns visible</h3>
+            <p>
+              By harmonizing PPMI, FoxInsight, PDBP, and BioFIND, the paper can map motor heterogeneity at a scale that single-cohort
+              studies cannot easily reach.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Validation boundary</h3>
+            <p>
+              Because this manuscript is complete but not yet published, trial-size reduction, treatment matching, and response
+              differences should be read as validation hypotheses rather than finished clinical rules.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="figures-title">
+        <h2 class="section-title" id="figures-title">Primary Figures</h2>
+        <p class="section-intro">
+          Read the figures as a trial-design workflow: cohort harmonization creates the evidence base, the phenotype map organizes
+          heterogeneity, trajectories identify rapid progressors, and the pipeline shows how this could guide future studies.
+        </p>
+        <div class="figure-grid">
+          <article class="figure-card">
+            <img src="assets/figures/npj-study-design-framework.png" alt="Study design framework for multi-cohort motor phenotyping." />
+            <h3>Study design framework</h3>
+            <p>Shows the four cohorts and the analysis flow from harmonization to validation.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/npj-bullseye-severity-model.png" alt="Bullseye severity model mapping 70 phenotypes." />
+            <h3>70-phenotype bullseye</h3>
+            <p>A compact visual summary of the high-resolution motor phenotype map.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/npj-neuroanatomical-framework.png" alt="Neuroanatomical basis of motor phenotypes." />
+            <h3>Neuroanatomical hypothesis map</h3>
+            <p>Frames possible neuroanatomical interpretation while keeping it as a hypothesis requiring validation.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/npj-precision-medicine-pipeline.png" alt="Precision medicine pipeline for Parkinson's disease." />
+            <h3>Precision medicine pipeline</h3>
+            <p>Shows how screening, biomarkers, phenotyping, treatment assignment, and monitoring could connect in future studies.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="callout" aria-labelledby="ai4pd-role-title">
+        <h2 class="section-title" id="ai4pd-role-title">What This Adds To AI4PD</h2>
+        <p>
+          This work gives AI4PD its trial-design layer. It uses multi-cohort motor phenotyping to identify rapid progressors and
+          other motor groups that could help future disease-modification trials enroll more informative cohorts.
+        </p>
+        <p class="disclaimer">
+          Validation note: this work is completed but unpublished. Interpretation should emphasize prospective validation and avoid
+          presenting phenotype-specific treatment response as clinical guidance.
+        </p>
+      </section>
+
+      <nav class="page-nav" aria-label="Related research">
+        <a href="miccai-motor-states.html">Motor-state trajectories <span>Calibrated posterior trajectories and imaging links.</span></a>
+        <a href="medrxiv-biomarkers.html">Biomarker stratification <span>Mechanism-aware genetic and wearable stratification.</span></a>
+        <a href="qc-phast.html">Next: QC-PHAST digital twin <span>Digital-twin methods and quantum search.</span></a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <h3>AI4PD Research</h3>
+          <p>Summary of the NPJ manuscript in preparation on trial enrichment.</p>
+        </div>
+        <div>
+          <h3>Manuscript</h3>
+          <div class="footer-links">
+            <span>Manuscript not posted publicly; contact authors for access.</span>
+          </div>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="https://cvc-lab.github.io/parkinsons-website/">AI4PD Home</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

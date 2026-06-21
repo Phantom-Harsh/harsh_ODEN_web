@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI4PD Research Portfolio | UT Austin CVC Lab</title>
+    <meta
+      name="description"
+      content="A UT Austin CVC Lab hub for AI4PD research on Parkinson's disease motor states, biomarkers, trial enrichment, and digital-twin methods."
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="title-row">
+          <div>
+            <p class="site-title">AI4PD Research Portfolio</p>
+            <p class="site-kicker">Computational Visualization Center, Oden Institute, The University of Texas at Austin</p>
+          </div>
+          <a class="back-link" href="https://cvc-lab.github.io/parkinsons-website/">AI4PD Home</a>
+        </div>
+        <nav class="site-nav" aria-label="Research sections">
+          <a href="#workstreams">Research Areas</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#validation">Validation Note</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="home-hero-clean" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">AI4PD evidence stack</p>
+          <h1 id="page-title">AI4PD builds testable models of Parkinson's heterogeneity.</h1>
+          <p class="lead-copy">
+            This work studies why Parkinson's disease looks different across people and changes over time. It combines motor
+            exams, imaging, genetics, biomarkers, wearable signals, and physics-aware modeling to support better stratification
+            and future prospective validation.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#workstreams">Explore research areas</a>
+            <a class="button secondary" href="miccai-motor-states.html">Start with MICCAI</a>
+          </div>
+        </div>
+
+        <figure class="home-hero-visual">
+          <img
+            src="assets/generated/home-evidence-stack.png"
+            alt="AI4PD evidence stack linking motor trajectories, biomarkers, trial enrichment, and digital twin methods."
+          />
+          <figcaption>Four complementary layers of the AI4PD research program.</figcaption>
+        </figure>
+      </section>
+
+      <section id="workstreams" aria-labelledby="workstreams-title">
+        <h2 class="section-title" id="workstreams-title">Research Areas</h2>
+        <p class="section-intro">
+          Each area answers a different part of the same question: how can data help us describe Parkinson's disease in a way
+          that is clinically meaningful, biologically grounded, and computationally reliable?
+        </p>
+        <div class="workstream-grid">
+          <article class="workstream-card">
+            <div class="badge-row">
+              <span class="badge accepted">MICCAI accepted</span>
+              <span class="badge preprint">bioRxiv</span>
+            </div>
+            <h3>Motor-state trajectories</h3>
+            <p>Learns probabilistic motor states from clinical exam visits and tracks how those states change over time.</p>
+            <div class="paper-links">
+              <a href="miccai-motor-states.html">Learn more</a>
+            </div>
+          </article>
+
+          <article class="workstream-card">
+            <div class="badge-row"><span class="badge preprint">medRxiv</span></div>
+            <h3>Biomarker stratification</h3>
+            <p>Links genetic risk, molecular assays, early disease signals, and wearable gait measures into one stratification layer.</p>
+            <div class="paper-links">
+              <a href="medrxiv-biomarkers.html">Learn more</a>
+            </div>
+          </article>
+
+          <article class="workstream-card">
+            <div class="badge-row"><span class="badge internal">Manuscript complete</span></div>
+            <h3>Trial enrichment</h3>
+            <p>Uses large multi-cohort motor phenotyping to find rapid progressors and design more informative future trials.</p>
+            <div class="paper-links">
+              <a href="npj-trial-enrichment.html">Learn more</a>
+            </div>
+          </article>
+
+          <article class="workstream-card">
+            <div class="badge-row">
+              <span class="badge target">Methods direction</span>
+              <span class="badge internal">Thesis</span>
+            </div>
+            <h3>QC-PHAST digital twin</h3>
+            <p>Develops physics-aware digital-twin methods for studying critical transition windows in complex biological dynamics.</p>
+            <div class="paper-links">
+              <a href="qc-phast.html">Learn more</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="roadmap" class="portfolio-logic" aria-labelledby="roadmap-title">
+        <h2 class="section-title" id="roadmap-title">How The Work Fits Together</h2>
+        <p class="section-intro">
+          Read the portfolio as one connected research program. The first papers build patient evidence; the methods work asks how
+          that evidence could eventually support structured digital-twin modeling.
+        </p>
+        <div class="logic-grid">
+          <div class="logic-panel">
+            <ol class="logic-list">
+              <li>
+                <strong>Motor trajectories</strong>
+                <span>What patterns do patients show, and how do those patterns change over time?</span>
+              </li>
+              <li>
+                <strong>Biomarker stratification</strong>
+                <span>Which genetic, molecular, imaging, and wearable signals help explain those patterns?</span>
+              </li>
+              <li>
+                <strong>Trial enrichment</strong>
+                <span>Which patients may make future trials more sensitive to real progression?</span>
+              </li>
+              <li>
+                <strong>QC-PHAST methods</strong>
+                <span>How could the evidence streams become a structured, stability-aware digital twin?</span>
+              </li>
+            </ol>
+          </div>
+          <aside class="logic-panel translation-panel" aria-label="Translation boundary">
+            <h3>Translation boundary</h3>
+            <p>
+              Current evidence supports retrospective stratification, imaging association, biomarker framing, and cohort-design
+              hypotheses.
+            </p>
+            <p>
+              The next step is prospective testing: do these labels improve enrollment, endpoint sensitivity, or hypothesis design?
+            </p>
+            <p>
+              AI4PD is not presented as autonomous diagnosis, DBS targeting, prescribing, or individual treatment recommendation.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="validation" class="callout" aria-labelledby="validation-title">
+        <h2 class="section-title" id="validation-title">Validation Note</h2>
+        <p>
+          AI4PD is a research program moving from retrospective evidence toward prospective validation. Accepted and posted work
+          is labeled as current evidence; manuscript-stage and thesis methods work is labeled separately.
+        </p>
+        <p class="disclaimer">
+          This research supports cohort stratification and validation planning. It does not present an
+          autonomous diagnostic, DBS-targeting, or prescribing system.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <h3>AI4PD Research</h3>
+          <p>A UT Austin CVC Lab research portfolio for Parkinson's disease stratification, trial enrichment, and digital-twin methods.</p>
+        </div>
+        <div>
+          <h3>Primary Links</h3>
+          <div class="footer-links">
+            <a href="miccai-motor-states.html">Motor-state trajectories</a>
+            <a href="medrxiv-biomarkers.html">Biomarker stratification</a>
+            <a href="npj-trial-enrichment.html">Trial enrichment</a>
+            <a href="qc-phast.html">QC-PHAST digital twin</a>
+          </div>
+        </div>
+        <div>
+          <h3>Preprints</h3>
+          <div class="footer-links">
+            <a href="https://www.biorxiv.org/content/10.64898/2026.06.12.732003v1">bioRxiv paper page</a>
+            <a href="https://www.medrxiv.org/content/10.64898/2025.12.02.25340302v1">medRxiv paper page</a>
+            <a href="https://cvc-lab.github.io/parkinsons-website/">AI4PD Home</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

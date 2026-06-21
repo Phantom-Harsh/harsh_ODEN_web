@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motor-State Trajectories | AI4PD Research Portfolio</title>
+    <meta
+      name="description"
+      content="AI4PD research page for the MICCAI accepted and bioRxiv-expanded motor-state trajectory work."
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="title-row">
+          <div>
+            <p class="site-title">AI4PD Research Portfolio</p>
+            <p class="site-kicker">Motor-state trajectories and imaging-associated heterogeneity</p>
+          </div>
+          <a class="back-link" href="index.html">Home</a>
+        </div>
+        <nav class="site-nav" aria-label="Research pages">
+          <a href="index.html">Home</a>
+          <a href="miccai-motor-states.html">MICCAI</a>
+          <a href="medrxiv-biomarkers.html">medRxiv</a>
+          <a href="npj-trial-enrichment.html">NPJ</a>
+          <a href="qc-phast.html">QC-PHAST</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="paper-hero" aria-labelledby="page-title">
+        <p class="crumbs"><a href="index.html">AI4PD Research</a> / MICCAI and bioRxiv trajectory paper</p>
+        <div class="paper-hero-grid">
+          <div>
+            <div class="badge-row">
+              <span class="badge accepted">MICCAI accepted</span>
+              <span class="badge preprint">bioRxiv expanded</span>
+              <span class="badge latest">Latest final update</span>
+            </div>
+            <h1 id="page-title">Mapping Parkinson's motor patterns as changing states, not fixed labels.</h1>
+            <p class="lead-copy">
+              This work uses clinical motor exam scores to learn motor states in Parkinson's disease. Instead of forcing each visit
+              into one fixed subtype, the model keeps probabilities, checks uncertainty, and follows how motor patterns change across
+              visits. The later versions add stronger stability checks and connect the states with imaging and external BioFIND outcomes.
+            </p>
+            <p class="author-note">
+              <strong>Authors:</strong> Harsh Milind Tirhekar, Priyanshi Yadav, and Chandrajit Bajaj.
+            </p>
+            <div class="hero-actions">
+              <span class="button secondary disabled" aria-disabled="true">Latest update available by request</span>
+              <a class="button secondary" href="#version-history">Compare versions</a>
+              <a class="button secondary" href="https://www.biorxiv.org/content/10.64898/2026.06.12.732003v1">bioRxiv paper page</a>
+              <a class="button secondary" href="Files_Uploaded/MICCAI-sub.pdf">Read accepted manuscript</a>
+              <a class="button secondary" href="Files_Uploaded/MICCAI_Expanded.pdf">Read expanded manuscript</a>
+            </div>
+            <p class="contact-note">
+              For access to unpublished manuscript files, contact
+              <a href="mailto:cbajaj@cs.utexas.edu">cbajaj@cs.utexas.edu</a> or
+              <a href="mailto:harsh.tirhekar@utexas.edu">harsh.tirhekar@utexas.edu</a>.
+            </p>
+          </div>
+          <figure class="hero-panel">
+            <img src="assets/figures/miccai-motor-transition-matrix.png" alt="Patient-level visit-to-visit motor-state transition matrix." />
+            <figcaption>Lead figure: patient-level visit-to-visit motor-state transition matrix.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="paper-story-title">
+        <h2 class="section-title" id="paper-story-title">The Story In One Minute</h2>
+        <p class="section-intro">
+          A motor exam is a snapshot. This paper turns thousands of those snapshots into a movie of Parkinson's motor states.
+          The central idea is simple: do not force every patient visit into a rigid label. Keep uncertainty visible, track change
+          over time, and test whether the learned states connect to imaging and external clinical endpoints.
+        </p>
+        <div class="storyline-grid">
+          <article class="storyline-card">
+            <h3>The problem</h3>
+            <p>Parkinson's motor symptoms are mixed. Tremor, rigidity, bradykinesia, axial impairment, and bulbar symptoms can combine differently even at the same total severity.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The idea</h3>
+            <p>Learn motor states as probabilities, then follow each patient's dominant state and transitions across visits.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The validation</h3>
+            <p>Check stability with patient-level refits, connect states to DaTSCAN and MRI, and test endpoint gradients in BioFIND.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>The result</h3>
+            <p>AI4PD gets a motor-state language that is dynamic, uncertainty-aware, and ready to connect with biomarkers and trials.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="reader-title">
+        <h2 class="section-title" id="reader-title">Read This Through Three Lenses</h2>
+        <div class="reader-grid">
+          <article class="reader-card">
+            <h3>Medical lens</h3>
+            <p><strong>Clinical meaning:</strong> patients are not just mild, moderate, or severe. They can have different motor patterns and can move between those patterns over time.</p>
+          </article>
+          <article class="reader-card">
+            <h3>Biomedical lens</h3>
+            <p><strong>Biological link:</strong> the model asks whether motor patterns align with dopaminergic imaging, structural MRI, and external BioFIND endpoints.</p>
+          </article>
+          <article class="reader-card">
+            <h3>AI/ML lens</h3>
+            <p><strong>Modeling contribution:</strong> probabilistic clustering is paired with refit-stability testing, held-out prediction, and soft imaging-to-state learning.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="version-history" aria-labelledby="version-title">
+        <h2 class="section-title" id="version-title">MICCAI Version History</h2>
+        <p class="section-intro">
+          These three documents tell the same scientific story at increasing depth. The accepted MICCAI paper introduces the model.
+          The bioRxiv version expands it into a fuller trajectory analysis. The latest version is a major validation update:
+          it organizes the work around refit stability, falsifiable claims, patient-held-out validation, imaging-to-state prediction,
+          external BioFIND endpoint gradients, and reproducible baseline checks.
+        </p>
+        <div class="version-grid">
+          <article class="version-card">
+            <div class="badge-row"><span class="badge accepted">Version 1</span><span class="badge accepted">MICCAI accepted</span></div>
+            <h3>Conference paper: posterior-aware motor phenotyping</h3>
+            <p><strong>File:</strong> MICCAI-sub.pdf</p>
+            <ul class="tight-list">
+              <li>Compact 11-page accepted MICCAI version.</li>
+              <li>Introduces the Bayesian mixture model sweep across 2,912 configurations.</li>
+              <li>Finds a five-state visit-level representation and reports uncertainty-aware assignment.</li>
+              <li>Connects motor states with DaTSCAN, MRI, and BioFIND transfer checks.</li>
+              <li>Clearly states that the five states are not five fixed biological PD subtypes.</li>
+            </ul>
+            <div class="paper-links">
+              <a href="Files_Uploaded/MICCAI-sub.pdf">Read accepted manuscript</a>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="badge-row"><span class="badge preprint">Version 2</span><span class="badge preprint">bioRxiv posted</span></div>
+            <h3>Preprint expansion: posterior-calibrated multimodal motor states</h3>
+            <p><strong>File:</strong> MICCAI_Expanded.pdf</p>
+            <ul class="tight-list">
+              <li>Expands the conference paper into a journal-style preprint posted on bioRxiv.</li>
+              <li>Adds patient-level trajectories, showing which patients stay stable and which patients change state over time.</li>
+              <li>Separates overall motor severity from more specific tremor-versus-axial pattern differences.</li>
+              <li>Adds refit-stability calibration, future transition prediction, imaging-to-state prediction, and BioFIND endpoint gradients.</li>
+              <li>Reframes the result as dynamic motor-state profiles for research stratification, not static subtype discovery.</li>
+            </ul>
+            <div class="paper-links">
+              <a href="https://www.biorxiv.org/content/10.64898/2026.06.12.732003v1">bioRxiv paper page</a>
+              <a href="Files_Uploaded/MICCAI_Expanded.pdf">Read expanded manuscript</a>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="badge-row"><span class="badge latest">Version 3</span><span class="badge latest">Latest final update</span></div>
+            <h3>Final validation update: refit stability and external evidence</h3>
+            <p><strong>Status:</strong> latest final update, not posted publicly.</p>
+            <ul class="tight-list">
+              <li>Final upgraded manuscript intended to update the bioRxiv version.</li>
+              <li>Frames the method as posterior/refit-stability-calibrated multimodal motor-state modeling, not just posterior clustering.</li>
+              <li>Reports the final verified outputs in one evidence table covering stability, transitions, residual severity checks, calibration, temporal prediction, imaging recovery, BioFIND transfer, and baseline seed stability.</li>
+              <li>Foregrounds the claims-falsifiers-evidence table so every major claim has a clear way it could fail.</li>
+              <li>Makes discovery provenance explicit by separating the frozen BGMM state-space discovery from downstream validation.</li>
+              <li>Adds explicit future multiscale AI framing while keeping multi-omics, therapy-response, and clinical deployment as future validation targets.</li>
+            </ul>
+            <div class="paper-links">
+              <span>Contact authors for access.</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="latest-upgrade-title">
+        <h2 class="section-title" id="latest-upgrade-title">What The Latest Version Adds</h2>
+        <p class="section-intro">
+          The latest version is the final validation-centered version of the MICCAI line. Some analyses began in the bioRxiv expansion,
+          but this update makes the evidence package clearer, easier to audit, and easier to defend scientifically.
+        </p>
+        <div class="storyline-grid">
+          <article class="storyline-card">
+            <h3>Reliability becomes central</h3>
+            <p>The manuscript asks whether the same patient stays in a similar motor-state family when the model is refit. Mean confidence is 0.989, bootstrap consistency is 0.849, and ECE-stability is 0.140.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>Claims are made falsifiable</h3>
+            <p>The claims/falsifiers table asks what would disprove each result: unstable state families, no transitions, severity-only clusters, poor imaging recovery, or no BioFIND endpoint gradients.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>Validation outputs are consolidated</h3>
+            <p>The headline table brings the main values together: 0.925 dominant-state stability, 25.5% transitions, transition AUC 0.830, imaging JSD 0.209, and BioFIND severity eta-squared 0.628.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>Severity is stress-tested</h3>
+            <p>The latest version keeps five residual components across total-score, PC1, leave-one-domain, non-target-burden, and clinical-only severity axes.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>Imaging becomes a stronger test</h3>
+            <p>DaTSCAN and MRI are not only post-hoc validation. They are used to predict soft motor posterior vectors under patient-held-out evaluation.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>External validity is made concrete</h3>
+            <p>BioFIND transfer is reported as endpoint-gradient evidence, including severity, axial, Hoehn and Yahr, and motor-domain gradients with bootstrap intervals.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>Baselines and leakage are documented</h3>
+            <p>The latest version reports seed stability across 75 runs and separates the original BGMM discovery step from downstream patient-held-out validation.</p>
+          </article>
+          <article class="storyline-card">
+            <h3>Future AI4PD integration is clearer</h3>
+            <p>It frames motor states as one evidence stream in a future multiscale system, alongside biomarkers, imaging, wearables, therapy exposure, and outcomes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="claim-title">
+        <h2 class="section-title" id="claim-title">What The Paper Shows, Suggests, And Does Not Claim</h2>
+        <div class="claim-grid">
+          <article class="claim-card shows">
+            <h3>Shows</h3>
+            <p>Motor-state trajectories can be learned from repeated MDS-UPDRS-III exams, checked for refit stability, and linked with imaging and external BioFIND endpoints.</p>
+          </article>
+          <article class="claim-card suggests">
+            <h3>Suggests</h3>
+            <p>Uncertainty-aware motor trajectories may help stratify cohorts, study future axial burden, and connect clinical motor patterns to imaging-supported biology.</p>
+          </article>
+          <article class="claim-card boundary">
+            <h3>Does not claim</h3>
+            <p>The five states are not asserted to be fixed biological subtypes, a diagnostic device, or a treatment-selection rule for an individual patient.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="method-flow-title">
+        <h2 class="section-title" id="method-flow-title">Method Flow</h2>
+        <div class="pipeline-flow">
+          <article class="pipeline-step">
+            <span class="step-index">1</span>
+            <h3>Motor exam visits</h3>
+            <p>Use complete MDS-UPDRS-III motor-domain visits from PPMI.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">2</span>
+            <h3>Probabilistic states</h3>
+            <p>Assign each visit a soft posterior over motor states instead of one hard label.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">3</span>
+            <h3>Patient trajectories</h3>
+            <p>Aggregate visits into patient-level state families, transitions, entropy, and dwell behavior.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">4</span>
+            <h3>Reliability checks</h3>
+            <p>Use patient-blocked refits, severity residualization, and patient-held-out prediction.</p>
+          </article>
+          <article class="pipeline-step">
+            <span class="step-index">5</span>
+            <h3>External signal</h3>
+            <p>Test imaging recovery and BioFIND endpoint gradients without claiming ground-truth subtypes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="metrics-title">
+        <h2 class="section-title" id="metrics-title">Key Results</h2>
+        <div class="metric-grid">
+          <article class="metric">
+            <strong>29,366</strong>
+            <span>PPMI motor visits</span>
+            <p>Clinical motor visits used to learn and test the motor-state trajectories.</p>
+          </article>
+          <article class="metric">
+            <strong>0.925</strong>
+            <span>dominant-state stability</span>
+            <p>Most patients had a dominant motor-state family across follow-up.</p>
+          </article>
+          <article class="metric">
+            <strong>25.5%</strong>
+            <span>ever transitioned</span>
+            <p>About one quarter of patients changed dominant state at least once.</p>
+          </article>
+          <article class="metric">
+            <strong>0.830</strong>
+            <span>future transition AUC</span>
+            <p>Held-out prediction of whether a future motor-state transition occurs.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="validation-snapshot-title">
+        <h2 class="section-title" id="validation-snapshot-title">Validation Snapshot</h2>
+        <div class="table-wrap">
+          <table class="validation-table">
+            <thead>
+              <tr>
+                <th>Validation question</th>
+                <th>How it was tested</th>
+                <th>Result</th>
+                <th>Why it matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Are patient-level state families stable?</td>
+                <td>Patient-level posterior aggregation and transition tracking.</td>
+                <td>Dominant-state stability 0.925; 25.5% ever transitioned.</td>
+                <td>Supports a trajectory model rather than a fixed subtype label.</td>
+              </tr>
+              <tr>
+                <td>Are posteriors overconfident?</td>
+                <td>250 patient-blocked bootstrap refits with label alignment.</td>
+                <td>Confidence 0.989 vs consistency 0.849; ECE-stability 0.140.</td>
+                <td>Makes uncertainty visible instead of hiding model instability.</td>
+              </tr>
+              <tr>
+                <td>Is this only severity?</td>
+                <td>Residual profile models across five severity axes.</td>
+                <td>Five residual components retained; raw-vs-residual ARI 0.228.</td>
+                <td>Shows residual tremor-axial profile signal beyond total motor burden.</td>
+              </tr>
+              <tr>
+                <td>Can imaging recover state information?</td>
+                <td>Patient-held-out soft-label prediction from DaTSCAN and MRI features.</td>
+              <td>Fused imaging JSD 0.209; macro-AUROC 0.692.</td>
+              <td>Tests whether imaging can recover motor-state information in held-out patients.</td>
+              </tr>
+              <tr>
+                <td>Does the pattern transfer externally?</td>
+                <td>BioFIND assignment and endpoint-gradient testing.</td>
+                <td>Severity eta-squared 0.628; axial eta-squared 0.550.</td>
+                <td>Shows external clinical gradients, while still requiring prospective validation.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="story-title">
+        <h2 class="section-title" id="story-title">How The Paper Builds The Claim</h2>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>From score to state</h3>
+            <p>
+              The paper does not treat the MDS-UPDRS-III total score as the whole story. It uses the pattern across motor domains
+              to describe the kind of motor state present at a visit.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Uncertainty is part of the output</h3>
+            <p>
+              A patient visit can sit between states. The model reports probabilities and then tests whether those probabilities
+              remain stable when the model is refit on patient-level resamples.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Imaging asks whether the states matter</h3>
+            <p>
+              DaTSCAN and FreeSurfer MRI are used as external checks. If motor states show imaging-associated gradients, they become
+              more useful than labels that only summarize exam items.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>What the paper avoids overclaiming</h3>
+            <p>
+              These states are research stratification tools. They should not be read as five permanent biological subtypes or as a
+              clinical classifier for individual care.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="figures-title">
+        <h2 class="section-title" id="figures-title">Primary Figures</h2>
+        <p class="section-intro">
+          Read the figures as a progression: first the transition matrix shows movement between states, then the calibration plot
+          shows whether confidence is trustworthy, then prediction and imaging figures show whether the states carry clinical signal.
+        </p>
+        <div class="figure-grid">
+          <article class="figure-card">
+            <img src="assets/figures/miccai-refit-calibration.png" alt="Refit-stability posterior calibration curve." />
+            <h3>Refit-stability calibration</h3>
+            <p>Shows whether model confidence agrees with stability under patient-level refitting.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/miccai-future-axial-prediction.png" alt="Future axial burden feature importance." />
+            <h3>Future axial burden prediction</h3>
+            <p>Shows which current signals help predict later axial motor burden.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/miccai-effect-size-imaging.png" alt="Effect-size-first imaging validation." />
+            <h3>Effect-size-first imaging validation</h3>
+            <p>Connects motor states with DaTSCAN and selected MRI measurements.</p>
+          </article>
+          <article class="figure-card">
+            <img src="assets/figures/miccai-biofind-endpoint-gradients.png" alt="BioFIND endpoint gradients." />
+            <h3>BioFIND endpoint gradients</h3>
+            <p>Shows whether the PPMI-derived states follow meaningful patterns in an external cohort.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="callout" aria-labelledby="ai4pd-role-title">
+        <h2 class="section-title" id="ai4pd-role-title">What This Adds To AI4PD</h2>
+        <p>
+          This work gives AI4PD its motor-trajectory layer. It turns repeated clinical motor exams into uncertainty-aware states,
+          follows how those states change over time, and connects the patterns to imaging and external BioFIND endpoints.
+        </p>
+        <p class="disclaimer">
+          Validation note: this is retrospective evidence for research stratification and prospective validation, not an autonomous
+          diagnosis or individual treatment recommendation.
+        </p>
+      </section>
+
+      <nav class="page-nav" aria-label="Related research">
+        <a href="medrxiv-biomarkers.html">Next: Biomarker precision stratification <span>Genetics, molecular assays, wearables, prodromal markers.</span></a>
+        <a href="npj-trial-enrichment.html">Trial enrichment <span>Rapid progressors and cohort design.</span></a>
+        <a href="qc-phast.html">QC-PHAST digital twin <span>Forward-looking digital-twin dynamics.</span></a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <h3>AI4PD Research</h3>
+          <p>Summary of the MICCAI accepted and bioRxiv-expanded motor trajectory work.</p>
+        </div>
+        <div>
+          <h3>Manuscripts</h3>
+          <div class="footer-links">
+            <a href="Files_Uploaded/MICCAI-sub.pdf">MICCAI accepted</a>
+            <a href="https://www.biorxiv.org/content/10.64898/2026.06.12.732003v1">bioRxiv paper page</a>
+            <a href="Files_Uploaded/MICCAI_Expanded.pdf">bioRxiv expanded</a>
+            <span>latest final update: contact authors for access</span>
+          </div>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="https://cvc-lab.github.io/parkinsons-website/">AI4PD Home</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
